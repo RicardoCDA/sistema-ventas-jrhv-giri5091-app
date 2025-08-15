@@ -1,0 +1,20 @@
+{
+  "alumnos": [
+    {
+      "id": "9e3e",
+      "numero_control": "1",
+      "nombre": "Jose Ricardo",
+      "email": "jricardo@gmail.com",
+      "fecha_registro": "2025-08-15T00:30:06.613Z",
+      "username": "jricardo",
+      "password": "ricardo123",
+      "activo": true,
+      "role": "alumno"
+    },
+    {
+      "id": "8b5f",
+      "username": "jricardo",
+      "password": "ricardo123"
+    }
+  ]
+}
